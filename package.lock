@@ -1,0 +1,21 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "blood_sample_leaf"
+      url: "https://github.com/hol-org/blood-sample-leaf.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "009811589452a485109619014d2ae78be6c31e9d"
+      hash: "blake3:7e9194a4eb7b9f2fed0377c6c81b6e3f75eb6be0582df6daae4d3ca2df42143b"
+    }
+    LockedDep {
+      name: "blood_sample_middle"
+      url: "https://github.com/hol-org/blood-sample-middle.git"
+      version: "0.1.0"
+      ref: "refs/tags/v0.1.0"
+      commit: "8ad983823c4bff34f24e01aa5efe3078d0d86e2c"
+      hash: "blake3:7c6bc2a0e4e338bc85624b67b4b33a862131feb8f1ec7bfac43f0547bd4675ac"
+      deps: ["blood_sample_leaf"]
+    }
+  ]
+}
