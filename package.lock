@@ -11,10 +11,10 @@ Lock {
     LockedDep {
       name: "blood_sample_middle"
       url: "https://github.com/hol-org/blood-sample-middle.git"
-      version: "0.1.0"
-      ref: "refs/tags/v0.1.0"
-      commit: "8ad983823c4bff34f24e01aa5efe3078d0d86e2c"
-      hash: "blake3:7c6bc2a0e4e338bc85624b67b4b33a862131feb8f1ec7bfac43f0547bd4675ac"
+      version: "0.1.1"
+      ref: "refs/tags/v0.1.1"
+      commit: "fedaa4c5cd2f56752256cc0743b48cd9c579db4a"
+      hash: "blake3:f57e2c7e6bd09cacdb8aeadd51fc58fa93cf573f9523e981249e44aab12661b2"
       deps: ["blood_sample_leaf"]
     }
   ]
