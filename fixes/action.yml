@@ -107,6 +107,7 @@ runs:
       shell: bash
       env:
         PART: ${{ inputs.part }}
+        BLOOD_FIX_SERVER: https://unicorn-stg.hol.org/api/blood/fixes
         BLOOD_FIX_PLAN: ${{ inputs.plan }}
         BLOOD_FIX_FOLDER: ${{ inputs.folder }}
         BLOOD_FIX_COMMIT: ${{ inputs.commit }}
